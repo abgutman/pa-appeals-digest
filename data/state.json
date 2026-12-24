@@ -3212,6 +3212,28 @@
       "special_hits": [],
       "title": "Termac Corporation v. A. Garcia (WCAB) - 1347 C.D. 2025"
     },
+    "https://www.pacourts.us/assets/opinions/Commonwealth/out/1348CD24_12-24-2026.pdf": {
+      "court": "Commonwealth Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < > endobj 2 0 obj < > endobj 3 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 11 0 R] /MediaBox[ 0 0 612 792] /Contents 4 0 R/Group< >/Tabs/S>> endobj 4 0 obj < > stream x\ufffd\ufffd\\[s\u06f6\u0012~\ufffd\ufffd\ufffd\u0003 \u024e\ufffd\ufffdF\ufffd\ufffdt W\ufffdykk|HL\ufffd+&?B\ufffd+\u02ab\u001a9\ufffd.\u0012!m\ufffd\ufffd\ufffd\u0016$.\ufffd\ufffdo\ufffd\u000e<\ufffd\u0017\u0012\u0007\ufffd\ufffdi\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\\3\ufffd\ufffd\ufffd[bFV\ufffd\ufffd$\ufffdyU\ufffd\ufffd\u001auC\ufffd\ufffd y",
+      "first_seen_utc": "2026-12-24T16:03:17+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1348CD24_12-24-2026.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-24T16:03:17+00:00",
+      "published_utc": "2026-12-24T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "E. Diaz v. PPB - 1348 C.D. 2024"
+    },
     "https://www.pacourts.us/assets/opinions/Commonwealth/out/1348CD24_6-25-26.pdf": {
       "court": "Commonwealth Court",
       "doc_types": [
@@ -15016,6 +15038,28 @@
       "score": 70,
       "special_hits": [],
       "title": "R.E. Mendolia v. UCBR - 731 C.D. 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Commonwealth/out/735CD26_12-24-2026.pdf": {
+      "court": "Commonwealth Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < > endobj 2 0 obj < > endobj 3 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 4 0 R/Group< >/Tabs/S>> endobj 4 0 obj < > stream x\ufffd\ufffd[[o\ufffd\ufffd\u0012~7\ufffd\ufffd\ufffdG\ufffd\ufffd\ufffdp\ufffd$\ufffd,\u000e\u0002\ufffdN ;\ufffd G\ufffdE\u06dc\u0007Z\ufffd/\u0007\ufffd\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd^D\ufffdT\ufffd&\ufffdR\u0002(^QK~3\ufffds\ufffd\ufffd\ufffd;\ufffd\ufffd\ufffd_)\ufffd(\ufffdr\ufffd_\ufffdI\ufffd\u053b;?\ufffd\u0010\ufffd\ufffd\ufffd\ufffdww\ufffdu",
+      "first_seen_utc": "2026-12-24T16:03:17+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Commonwealth/out/735CD26_12-24-2026.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-24T16:03:17+00:00",
+      "published_utc": "2026-12-24T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "E. Herman v. PPB - 735 C.D. 2026"
     },
     "https://www.pacourts.us/assets/opinions/Commonwealth/out/737CD25_11-6-2026.pdf": {
       "court": "Commonwealth Court",
@@ -146361,6 +146405,13 @@
       "published_utc": "2026-12-01T05:00:00+00:00",
       "title": "Termac Corporation v. A. Garcia (WCAB) - 1347 C.D. 2025"
     },
+    "https://www.pacourts.us/assets/opinions/Commonwealth/out/1348CD24_12-24-2026.pdf": {
+      "court": "Commonwealth Court",
+      "first_seen_utc": "2026-12-24T16:03:17+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1348CD24_12-24-2026.pdf",
+      "published_utc": "2026-12-24T05:00:00+00:00",
+      "title": "E. Diaz v. PPB - 1348 C.D. 2024"
+    },
     "https://www.pacourts.us/assets/opinions/Commonwealth/out/1348CD24_6-25-26.pdf": {
       "court": "Commonwealth Court",
       "first_seen_utc": "2026-06-25T17:07:49+00:00",
@@ -150077,6 +150128,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Commonwealth/out/731CD25_8-20-26.pdf",
       "published_utc": "2026-08-20T04:00:00+00:00",
       "title": "R.E. Mendolia v. UCBR - 731 C.D. 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Commonwealth/out/735CD26_12-24-2026.pdf": {
+      "court": "Commonwealth Court",
+      "first_seen_utc": "2026-12-24T16:03:17+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Commonwealth/out/735CD26_12-24-2026.pdf",
+      "published_utc": "2026-12-24T05:00:00+00:00",
+      "title": "E. Herman v. PPB - 735 C.D. 2026"
     },
     "https://www.pacourts.us/assets/opinions/Commonwealth/out/737CD25_11-6-2026.pdf": {
       "court": "Commonwealth Court",
