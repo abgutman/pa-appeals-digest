@@ -31659,6 +31659,60 @@
       "special_hits": [],
       "title": "Judgment Lists"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/122826 E.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < >>> endobj 2 0 obj < > endobj 3 0 obj [ 0 0 612 792 ] endobj 4 0 obj [ 0 0 612 792 ] endobj 5 0 obj << /Length 978 /Filter [ /FlateDecode ] >>...",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "flags": [],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/122826 E.pdf",
+      "pdf_link": null,
+      "place_hits": [],
+      "processed_utc": "2026-12-29T03:25:01+00:00",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 0,
+      "special_hits": [],
+      "title": "Judgment Lists"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/122826 M.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < >>> endobj 2 0 obj < > endobj 3 0 obj [ 0 0 612 792 ] endobj 4 0 obj [ 0 0 612 792 ] endobj 5 0 obj << /Length 925 /Filter [ /FlateDecode ] >>...",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "flags": [],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/122826 M.pdf",
+      "pdf_link": null,
+      "place_hits": [],
+      "processed_utc": "2026-12-29T03:25:01+00:00",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 0,
+      "special_hits": [],
+      "title": "Judgment Lists"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/122826 W.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < >>> endobj 2 0 obj < > endobj 3 0 obj [ 0 0 612 792 ] endobj 4 0 obj [ 0 0 612 792 ] endobj 5 0 obj << /Length 1299 /Filter [ /FlateDecode ] >>...",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "flags": [],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/122826 W.pdf",
+      "pdf_link": null,
+      "place_hits": [],
+      "processed_utc": "2026-12-29T03:25:01+00:00",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 0,
+      "special_hits": [],
+      "title": "Judgment Lists"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/2201EDA2025jo - 106712735350608739.pdf": {
       "court": "Superior Court",
       "doc_types": [
@@ -50415,6 +50469,29 @@
       "special_hits": [],
       "title": "Com. v. Simmons, Z.\nNo. 239 WDA 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A26014-26o - 107048375386168996.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 2 0 R/Group< >/Tabs/S/Parent 99 0 R>> endobj 2 0 obj < >stream x\ufffd\ufffd[\ufffdo\u001b\ufffd\u0011\ufffdn\ufffd\ufffd\ufffd~\ufffd \ufffd\ufffd\ufffd.p0\u0010\ufffdM\ufffd\u0000\ufffdk\ufffd\u0000\ufffdp\u81cd,\u06fa\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd!\ufffd%\ufffdF\ufffd\ufffd\u001a \ufffd\ufffd\ufffdr\ufffdCr\ufffd7\u000f}\ufffd\ufffd\u0010\ufffd\ufffd\u007f\ufffdT\ufffd\ufffdJ\ufffd\ufffdj\ufffd\ud5d7\u0017\ufffd\ufffdK",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "flags": [
+        "PLACE",
+        "PRECEDENTIAL"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A26014-26o - 107048375386168996.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-29T03:25:01+00:00",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 100,
+      "special_hits": [],
+      "title": "In Re: M.R.T.-H., Appeal of: S.J.H.\nNo. 746 WDA 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A26015-25m - 106702158349442873.pdf": {
       "court": "Superior Court",
       "doc_types": [
@@ -50480,6 +50557,29 @@
       "score": 70,
       "special_hits": [],
       "title": "Pennesi, R. v. DL Resources, Inc.\nNo. 452 WDA 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A26016-26m - 107048463386175550.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 2 0 R/Group< >/Tabs/S/Parent 97 0 R>> endobj 2 0 obj < >stream x\ufffd\ufffd\u001ako\ufffd8\ufffd{\ufffd\ufffd\u0007}\ufffd\u000f\ufffd\ufffdoJ@a \ufffd\ufffd\u0015w@\u000e p \ufffd\ufffdA\ufffd#6\u05b1\ufffd\ufffd\ufffd \ufffd~g\ufffd\ufffd^\u0016\ufffdl\ufffd\ufffd\u0002u$\ufffd\ufffd \ufffd\ufffd\ufffd\ufffd\ufffd\u0015 \ufffdU\\d,3\ufffdk+\ufffd \ufffd\ufffd\u0017\ufffd\ufffdG\ufffd\ufffd",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "flags": [
+        "PLACE",
+        "PRECEDENTIAL"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A26016-26m - 107048463386175550.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-29T03:25:01+00:00",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 100,
+      "special_hits": [],
+      "title": "Voorhis, J. v. Holman, K.\nNo. 650 WDA 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A26019-25m - 106810448361653998.pdf": {
       "court": "Superior Court",
@@ -50702,6 +50802,29 @@
       "score": 70,
       "special_hits": [],
       "title": "In Re: N.M.D., Appeal of: B.N.D.\nNo. 752 WDA 2026"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A26028-26m - 107048601386184111.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 2 0 R/Group< >/Tabs/S/Parent 84 0 R>> endobj 2 0 obj < >stream x\ufffd\ufffd[Yo\ufffd\ufffd\u0011~7\ufffd\ufffd\ufffdG*\ufffd\u0018\ufffd\ufffd&\ufffd@\ufffd\ufffdw\ufffd\ufffd\u0000A\ufffd `\u0010\ufffd\ufffd#\u0256\u0010\u065a\ufffd46\ufffd\ufffdSU\ufffdM6)\ufffd\ufffd\ufffd\ufffd\u0012\u0003\ufffd\u013e\ufffd\ufffd\ufffd\ufffd\ufffd.\ufffdz}U\u0016%\ufffd5BfeV\ufffd\ufffdmdvX__}",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "flags": [
+        "PLACE",
+        "PRECEDENTIAL"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A26028-26m - 107048601386184111.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-29T03:25:01+00:00",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 100,
+      "special_hits": [],
+      "title": "In Re: A.L.C. Appeal of: A.O.\nNo. 858 WDA 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A26030-26m - 107042234385667270.pdf": {
       "court": "Superior Court",
@@ -53972,6 +54095,28 @@
       "score": 100,
       "special_hits": [],
       "title": "Com. v. Muhammudi West, N.\nNo. 127 WDM 2026"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-M06002-26m - 107048461386175249.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "R /StructTreeRoot 52 0 R /Type/Catalog/ViewerPreferences 209 0 R >> endobj 2 0 obj < > endobj 3 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 16 0 R] /MediaBox[ 0 0 612 792] /Contents 4 0 R/Group< >/Tabs/S/StructParents 0>> endobj 4 0 obj < > stream...",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-M06002-26m - 107048461386175249.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-29T03:25:01+00:00",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "In the Int of: J.B., a Minor\nNo. 91 MDM 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S01001-26m - 106699398349121520.pdf": {
       "court": "Superior Court",
@@ -64487,6 +64632,50 @@
       "score": 100,
       "special_hits": [],
       "title": "Com. v. Dempsey, D.\nNo. 1992 EDA 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S12008-26m - 107048212386145829.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < > endobj 2 0 obj < > endobj 3 0 obj << /Contents [ 20 0 R ] /CropBox [ 0.0 0.0 612.0 792.0 ] /MediaBox [ 0.0 0.0 612.0 792.0 ] /Parent 2 0 R /Resources 21 0...",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S12008-26m - 107048212386145829.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-29T03:25:01+00:00",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Com. v. Donlon, B.\nNo. 482 EDA 2024"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S12009-26m - 107048243386149779.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < > endobj 2 0 obj < > endobj 3 0 obj << /Contents [ 28 0 R ] /CropBox [ 0.0 0.0 612.0 792.0 ] /MediaBox [ 0.0 0.0 612.0 792.0 ] /Parent 2 0 R /Resources 29 0...",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S12009-26m - 107048243386149779.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-29T03:25:01+00:00",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Com. v. Donlon, B.\nNo. 483 EDA 2024"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S12010-26m - 106797797360186774.pdf": {
       "court": "Superior Court",
@@ -86342,6 +86531,28 @@
       "score": 70,
       "special_hits": [],
       "title": "Com. v. Mann, D.\nNo. 41 WDA 2026"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S34025-26m - 107048842386202231.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 2 0 R/Group< >/Tabs/S/Annots 68 0 R/Parent 84 0 R>> endobj 2 0 obj < >stream x\ufffd\ufffd ko\ufffd\ufffd\ufffd\u0001\ufffd\u0007}\u0014 \ufffd\ufffdI 0pv\ufffdC\ufffd\ufffd\ufffd\ufffd\u000e\u0347K\u0010\ufffdd\ufffd\ufffdV\ufffd\ufffd$\u06fd_t\u007f\ufffd3\ufffd\u000f\ufffd\"\ufffdI\ufffdq X\"w\ufffd;\ufffd\ufffd\ufffd\ufffd\u000e\ufffd\ufffd\ufffdYUV\ufffd",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S34025-26m - 107048842386202231.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-29T03:25:01+00:00",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Com. v. G.C.\nNo. 135 WDA 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S34026-26m - 106939558375571624.pdf": {
       "court": "Superior Court",
@@ -156540,6 +156751,27 @@
       "published_utc": "2026-12-24T05:00:00+00:00",
       "title": "Judgment Lists"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/122826 E.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/122826 E.pdf",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "title": "Judgment Lists"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/122826 M.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/122826 M.pdf",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "title": "Judgment Lists"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/122826 W.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/122826 W.pdf",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "title": "Judgment Lists"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/2201EDA2025jo - 106712735350608739.pdf": {
       "court": "Superior Court",
       "first_seen_utc": "2026-03-13T20:29:02+00:00",
@@ -162406,6 +162638,13 @@
       "published_utc": "2026-12-22T05:00:00+00:00",
       "title": "Com. v. Simmons, Z.\nNo. 239 WDA 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A26014-26o - 107048375386168996.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A26014-26o - 107048375386168996.pdf",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "title": "In Re: M.R.T.-H., Appeal of: S.J.H.\nNo. 746 WDA 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A26015-25m - 106702158349442873.pdf": {
       "court": "Superior Court",
       "first_seen_utc": "2026-03-05T17:59:14+00:00",
@@ -162426,6 +162665,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A26016-25o - 106838445364671801.pdf",
       "published_utc": "2026-07-01T04:00:00+00:00",
       "title": "Pennesi, R. v. DL Resources, Inc.\nNo. 452 WDA 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A26016-26m - 107048463386175550.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A26016-26m - 107048463386175550.pdf",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "title": "Voorhis, J. v. Holman, K.\nNo. 650 WDA 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A26019-25m - 106810448361653998.pdf": {
       "court": "Superior Court",
@@ -162496,6 +162742,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A26027-26m - 107023615383892751.pdf",
       "published_utc": "2026-12-07T05:00:00+00:00",
       "title": "In Re: N.M.D., Appeal of: B.N.D.\nNo. 752 WDA 2026"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A26028-26m - 107048601386184111.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A26028-26m - 107048601386184111.pdf",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "title": "In Re: A.L.C. Appeal of: A.O.\nNo. 858 WDA 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A26030-26m - 107042234385667270.pdf": {
       "court": "Superior Court",
@@ -163518,6 +163771,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-M05008-26m - 107028075384322669.pdf",
       "published_utc": "2026-12-09T05:00:00+00:00",
       "title": "Com. v. Muhammudi West, N.\nNo. 127 WDM 2026"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-M06002-26m - 107048461386175249.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-M06002-26m - 107048461386175249.pdf",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "title": "In the Int of: J.B., a Minor\nNo. 91 MDM 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S01001-26m - 106699398349121520.pdf": {
       "court": "Superior Court",
@@ -166808,6 +167068,20 @@
       "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S12007-26m - 106845097365443615.pdf",
       "published_utc": "2026-07-08T04:00:00+00:00",
       "title": "Com. v. Dempsey, D.\nNo. 1992 EDA 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S12008-26m - 107048212386145829.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S12008-26m - 107048212386145829.pdf",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "title": "Com. v. Donlon, B.\nNo. 482 EDA 2024"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S12009-26m - 107048243386149779.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S12009-26m - 107048243386149779.pdf",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "title": "Com. v. Donlon, B.\nNo. 483 EDA 2024"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S12010-26m - 106797797360186774.pdf": {
       "court": "Superior Court",
@@ -173640,6 +173914,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S34024-26m - 106958090377418332.pdf",
       "published_utc": "2026-10-13T04:00:00+00:00",
       "title": "Com. v. Mann, D.\nNo. 41 WDA 2026"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S34025-26m - 107048842386202231.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-29T03:25:01+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S34025-26m - 107048842386202231.pdf",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "title": "Com. v. G.C.\nNo. 135 WDA 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S34026-26m - 106939558375571624.pdf": {
       "court": "Superior Court",
