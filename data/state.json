@@ -31942,6 +31942,60 @@
       "special_hits": [],
       "title": "Judgment Lists"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/123026 E.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < >>> endobj 2 0 obj < > endobj 3 0 obj [ 0 0 612 792 ] endobj 4 0 obj [ 0 0 612 792 ] endobj 5 0 obj << /Length 1353 /Filter [ /FlateDecode ] >>...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/123026 E.pdf",
+      "pdf_link": null,
+      "place_hits": [],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 0,
+      "special_hits": [],
+      "title": "Judgment Lists"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/123026 M.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < >>> endobj 2 0 obj < > endobj 3 0 obj [ 0 0 612 792 ] endobj 4 0 obj [ 0 0 612 792 ] endobj 5 0 obj << /Length 1453 /Filter [ /FlateDecode ] >>...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/123026 M.pdf",
+      "pdf_link": null,
+      "place_hits": [],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 0,
+      "special_hits": [],
+      "title": "Judgment Lists"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/123026 W.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < >>> endobj 2 0 obj < > endobj 3 0 obj [ 0 0 612 792 ] endobj 4 0 obj [ 0 0 612 792 ] endobj 5 0 obj << /Length 1233 /Filter [ /FlateDecode ] >>...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/123026 W.pdf",
+      "pdf_link": null,
+      "place_hits": [],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 0,
+      "special_hits": [],
+      "title": "Judgment Lists"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/2201EDA2025jo - 106712735350608739.pdf": {
       "court": "Superior Court",
       "doc_types": [
@@ -37799,6 +37853,29 @@
       "score": 70,
       "special_hits": [],
       "title": "Jung, M. v. Jung, Y.\nNo. 680 WDA 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A09015-26m - 107052165386469528.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "obj < >/Pages 2 0 R /StructTreeRoot 88 0 R /Type/Catalog/ViewerPreferences 425 0 R >> endobj 2 0 obj < > endobj 3 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 4 0 R/Group< >/Tabs/S/StructParents 0>> endobj 4 0 obj < >...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE",
+        "PRECEDENTIAL"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A09015-26m - 107052165386469528.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 100,
+      "special_hits": [],
+      "title": "In Re: Miller Trust Agreement, Appeal of: Miller, W.\nNo. 979 WDA 2025"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A09016-26m - 106900338371353828.pdf": {
       "court": "Superior Court",
@@ -49650,6 +49727,29 @@
       "special_hits": [],
       "title": "Com. v. Patz, K.\nNo. 1570 WDA 2024"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A23037-26m - 107052040386459211.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < > endobj 2 0 obj < > endobj 3 0 obj << /Contents [ 28 0 R ] /CropBox [ 0.0 0.0 612.0 792.0 ] /MediaBox [ 0.0 0.0 612.0 792.0 ] /Parent 2 0 R /Resources 29 0...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE",
+        "PRECEDENTIAL"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A23037-26m - 107052040386459211.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 100,
+      "special_hits": [],
+      "title": "Farmer, L. v. Lanier, C.\nNo. 211 EDA 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A23038-26m - 107023806383921274.pdf": {
       "court": "Superior Court",
       "doc_types": [
@@ -50092,6 +50192,28 @@
       "score": 70,
       "special_hits": [],
       "title": "In the Int. of: L.N., a Minor\nNo. 659 MDA 2026"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A24040-26m - 107052089386462100.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "R /StructTreeRoot 47 0 R /Type/Catalog/ViewerPreferences 227 0 R >> endobj 2 0 obj < > endobj 3 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 11 0 R] /MediaBox[ 0 0 612 792] /Contents 4 0 R/Group< >/Tabs/S/StructParents 0>> endobj 4 0 obj < > stream...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A24040-26m - 107052089386462100.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "In Re: Mental Health Commitments Appeal of: S.R.L.\nNo. 57 MDA 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A24042-25jo - 107023729383908789.pdf": {
       "court": "Superior Court",
@@ -51572,6 +51694,52 @@
       "score": 100,
       "special_hits": [],
       "title": "Griffin, T. v. The Bryn Mawr Hospital\nNo. 3361 EDA 2024"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A27022-26m - 107051905386446104.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < > endobj 2 0 obj < > endobj 3 0 obj << /Contents [ 20 0 R ] /CropBox [ 0.0 0.0 612.0 792.0 ] /MediaBox [ 0.0 0.0 612.0 792.0 ] /Parent 2 0 R /Resources 21 0...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE",
+        "PRECEDENTIAL"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A27022-26m - 107051905386446104.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 100,
+      "special_hits": [],
+      "title": "Pancella, E. v. 2509 South Fourth Operating\nNo. 558 EDA 2026"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A27023-26m - 107051972386451040.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < > endobj 2 0 obj < > endobj 3 0 obj << /Contents [ 20 0 R ] /CropBox [ 0.0 0.0 612.0 792.0 ] /MediaBox [ 0.0 0.0 612.0 792.0 ] /Parent 2 0 R /Resources 21 0...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE",
+        "PRECEDENTIAL"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A27023-26m - 107051972386451040.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 100,
+      "special_hits": [],
+      "title": "In the Int. of: A.S., Appeal of: T.W.\nNo. 1818 EDA 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A27026-26jo - 107027715384290229.pdf": {
       "court": "Superior Court",
@@ -72849,6 +73017,29 @@
       "special_hits": [],
       "title": "Com. v. Siple, G.\nNo. 2497 EDA 2025"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S20002-26m - 107052105386463612.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < > endobj 2 0 obj < > endobj 3 0 obj << /Contents [ 28 0 R ] /CropBox [ 0.0 0.0 612.0 792.0 ] /MediaBox [ 0.0 0.0 612.0 792.0 ] /Parent 2 0 R /Resources 29 0...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE",
+        "PRECEDENTIAL"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S20002-26m - 107052105386463612.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 100,
+      "special_hits": [],
+      "title": "Com. v. Harris J.\nNo. 1067 EDA 2024"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S20003-26m - 106967561378366994.pdf": {
       "court": "Superior Court",
       "doc_types": [
@@ -72938,6 +73129,29 @@
       "score": 70,
       "special_hits": [],
       "title": "Com. v. Mays, W.\nNo. 1102 EDA 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S20008-26m - 107052136386466392.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < > endobj 2 0 obj < > endobj 3 0 obj << /Contents [ 28 0 R ] /CropBox [ 0.0 0.0 612.0 792.0 ] /MediaBox [ 0.0 0.0 612.0 792.0 ] /Parent 2 0 R /Resources 29 0...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE",
+        "PRECEDENTIAL"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S20008-26m - 107052136386466392.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 100,
+      "special_hits": [],
+      "title": "Com. v. Geary, A.\nNo. 1416 EDA 2025"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S20009-26m - 106985752380058102.pdf": {
       "court": "Superior Court",
@@ -79287,6 +79501,28 @@
       "special_hits": [],
       "title": "Com. v. George, J., II\nNo. 1796 MDA 2025"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S26021-26m - 107052081386460767.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "R /StructTreeRoot 61 0 R /Type/Catalog/ViewerPreferences 248 0 R >> endobj 2 0 obj < > endobj 3 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 11 0 R] /MediaBox[ 0 0 612 792] /Contents 4 0 R/Group< >/Tabs/S/StructParents 0>> endobj 4 0 obj < > stream...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S26021-26m - 107052081386460767.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Com. v. Brown, R., Jr.\nNo. 1687 MDA 2025"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S26022-26m - 107005359381987461.pdf": {
       "court": "Superior Court",
       "doc_types": [
@@ -81317,6 +81553,28 @@
       "score": 70,
       "special_hits": [],
       "title": "Com. v. Nalbandian, G.\nNo. 1347 MDA 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S28025-26o - 107052071386459763.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "ructTreeRoot 61 0 R /Type/Catalog/ViewerPreferences 317 0 R >> endobj 2 0 obj < > endobj 3 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 9 0 R 12 0 R] /MediaBox[ 0 0 612 792] /Contents 4 0 R/Group< >/Tabs/S/StructParents 0>> endobj 4 0 obj <...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S28025-26o - 107052071386459763.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Com. v. Rosa-Escalera, A.\nNo. 1509 MDA 2025"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S28026-26m - 106895778370877548.pdf": {
       "court": "Superior Court",
@@ -85950,6 +86208,28 @@
       "special_hits": [],
       "title": "Com. v. Chester, A.\nNo. 329 EDA 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S33021-26m - 107052078386460363.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < > endobj 2 0 obj < > endobj 3 0 obj << /Contents [ 28 0 R ] /CropBox [ 0.0 0.0 612.0 792.0 ] /MediaBox [ 0.0 0.0 612.0 792.0 ] /Parent 2 0 R /Resources 29 0...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S33021-26m - 107052078386460363.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Com. v. Washington, N.\nNo. 2406 EDA 2025"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S33022-26m - 106939389375552127.pdf": {
       "court": "Superior Court",
       "doc_types": [
@@ -88217,6 +88497,29 @@
       "score": 100,
       "special_hits": [],
       "title": "Com. v. Fountain, D.\nNo. 2517 EDA 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S35038-26m - 107052294386486103.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Order/Non-opinion"
+      ],
+      "excerpt": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj < > endobj 2 0 obj < > endobj 3 0 obj << /Contents [ 36 0 R ] /CropBox [ 0.0 0.0 612.0 792.0 ] /MediaBox [ 0.0 0.0 612.0 792.0 ] /Parent 2 0 R /Resources 37 0...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE",
+        "PRECEDENTIAL"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S35038-26m - 107052294386486103.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 100,
+      "special_hits": [],
+      "title": "Com. v. Fountain, D.\nNo. 2519 EDA 2025"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S35039-26m - 107037227385183232.pdf": {
       "court": "Superior Court",
@@ -90625,6 +90928,28 @@
       "special_hits": [],
       "title": "Com. v. Randolph, T.\nNo. 429 MDA 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S38031-26m - 107052092386462818.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "uctTreeRoot 51 0 R /Type/Catalog/ViewerPreferences 242 0 R >> endobj 2 0 obj < > endobj 3 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 16 0 R 17 0 R] /MediaBox[ 0 0 612 792] /Contents 4 0 R/Group< >/Tabs/S/StructParents 0>> endobj 4 0 obj <...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S38031-26m - 107052092386462818.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Stewart, G. v. Rogers, J.\nNo. 385 MDA 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S38032-26m - 107014532382940402.pdf": {
       "court": "Superior Court",
       "doc_types": [
@@ -92261,6 +92586,28 @@
       "special_hits": [],
       "title": "Com. v. Strait, O.\nNo. 535 WDA 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S40029-26m - 107052112386464370.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "uctTreeRoot 43 0 R /Type/Catalog/ViewerPreferences 267 0 R >> endobj 2 0 obj < > endobj 3 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 11 0 R 12 0 R] /MediaBox[ 0 0 612 792] /Contents 4 0 R/Group< >/Tabs/S/StructParents 0>> endobj 4 0 obj <...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S40029-26m - 107052112386464370.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Com. v. Miller, D.\nNo. 613 WDA 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S40032-26m - 106997834381257550.pdf": {
       "court": "Superior Court",
       "doc_types": [
@@ -92349,6 +92696,28 @@
       "special_hits": [],
       "title": "Com. v. Robertson, T.\nNo. 343 WDA 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S40042-26m - 107051886386444040.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "R /StructTreeRoot 53 0 R /Type/Catalog/ViewerPreferences 253 0 R >> endobj 2 0 obj < > endobj 3 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 11 0 R] /MediaBox[ 0 0 612 792] /Contents 4 0 R/Group< >/Tabs/S/StructParents 0>> endobj 4 0 obj < > stream...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S40042-26m - 107051886386444040.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Com. v. Beck, D.\nNo. 536 WDA 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S40044-26o - 106989141380412018.pdf": {
       "court": "Superior Court",
       "doc_types": [
@@ -92415,6 +92784,28 @@
       "score": 100,
       "special_hits": [],
       "title": "Com. v. Martin, K.\nNo. 1135 MDA 2024"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S41003-26o - 107052121386464677.pdf": {
+      "court": "Superior Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "obj < >/Pages 2 0 R /StructTreeRoot 40 0 R /Type/Catalog/ViewerPreferences 187 0 R >> endobj 2 0 obj < > endobj 3 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 4 0 R/Group< >/Tabs/S/StructParents 0>> endobj 4 0 obj < >...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S41003-26o - 107052121386464677.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Snyder, T. v. Kramer, D.\nNo. 1092 MDA 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S41004-26m - 107040267385492371.pdf": {
       "court": "Superior Court",
@@ -102559,6 +102950,28 @@
       "special_hits": [],
       "title": "Lapp, E., Pet. v. Franklin, J., et al. - No. 131 MM 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/131WAL2026 - 107051802386429392.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "\ufffd\ufffd\ufffd9wT;-j\ufffd .\ufffdjoI|\ufffd6\ufffd\u049e\ufffd\ufffd\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffd\ufffd\u0003\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdD\ufffd/\ufffd\ufffd\ufffda\ufffd\u0000\ufffd\ufffd\u0001. endstream endobj 35 0 obj < > endobj 39 0 obj < > endobj 40 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 46 0 R/Group< >/Tabs/S/Parent 35 0 R>> endobj 41 0 obj < > endobj 42 0 obj < > endobj...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/131WAL2026 - 107051802386429392.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Commonwealth v. Phillips, E., Pet. - No. 131 WAL 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/131WM2026 - 106980538379614208.pdf": {
       "court": "Pennsylvania Supreme Court",
       "doc_types": [
@@ -106320,6 +106733,28 @@
       "special_hits": [],
       "title": "In Re: Nom. Pet. of Griffith; Apl. of: Peake - No. 17 EAP 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/170EAL2026 - 107051772386426940.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "/\ufffd\ufffdz\ufffd \ufffdN\ufffdF\u0452\ufffd\ufffd\ufffdk\u0012\u07e9M\ufffd/\ufffd\ufffd`x\ufffd\u007f\ufffd\ufffdUx\ufffd;\u000e\u000f\ufffd\u001b=o'\ufffd\ufffd\ufffd Q\ufffdg\ufffdo\ufffd?L`\u0000\ufffd endstream endobj 28 0 obj < > endobj 32 0 obj < > endobj 33 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 38 0 R/Group< >/Tabs/S/Parent 28 0 R>> endobj 34 0 obj < > endobj 35 0 obj < >...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/170EAL2026 - 107051772386426940.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Commonwealth v. Hutchinson, D., Pet. - No. 170 EAL 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/170MAL2026 - 106932767374845035.pdf": {
       "court": "Pennsylvania Supreme Court",
       "doc_types": [
@@ -106363,6 +106798,28 @@
       "score": 70,
       "special_hits": [],
       "title": "US Bank Trust Natl. Assoc. v. Schaeffer, K., Pet. - No. 170 MM 2026"
+    },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/171EAL2026 - 107051773386426940.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "/\ufffd\ufffdz\ufffd \ufffdN\ufffdF\u0452\ufffd\ufffd\ufffdk\u0012\u07e9M\ufffd/\ufffd\ufffd`x\ufffd\u007f\ufffd\ufffdUx\ufffd;\u000e\u000f\ufffd\u001b=o'\ufffd\ufffd\ufffd Q\ufffdg\ufffdo\ufffd?L`\u0000\ufffd endstream endobj 28 0 obj < > endobj 32 0 obj < > endobj 33 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 38 0 R/Group< >/Tabs/S/Parent 28 0 R>> endobj 34 0 obj < > endobj 35 0 obj < >...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/171EAL2026 - 107051773386426940.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Commonwealth v. Hutchinson, D., Pet. - No. 171 EAL 2026"
     },
     "https://www.pacourts.us/assets/opinions/Supreme/out/171MAL2026 - 106932768374845035.pdf": {
       "court": "Pennsylvania Supreme Court",
@@ -116868,6 +117325,28 @@
       "special_hits": [],
       "title": "Commonwealth. v. Bebo, T., Pet. - No. 296 MAL 2025"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/296MAL2026 - 107051783386427241.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "\ufffdz\ufffd \ufffdN\ufffdZ\ufffd2\ufffd;\ufffd\ufffd$\ufffdS\ufffdp_h\ufffd\ufffd\ufffdM_\ufffd\ufffdUx\u007f \u0007\u0007\ufffd\ufffd~o'\ufffd\ufffd\ufffd ^\ufffdg\ufffd_\ufffd?|.\u0001\ufffd endstream endobj 28 0 obj < > endobj 32 0 obj < > endobj 33 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 38 0 R/Group< >/Tabs/S/Parent 28 0 R>> endobj 34 0 obj < > endobj 35 0 obj <...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/296MAL2026 - 107051783386427241.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Commonwealth v. Almodovar, E., Pet. - No. 296 MAL 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/296WAL2025 - 106763397356272097.pdf": {
       "court": "Pennsylvania Supreme Court",
       "doc_types": [
@@ -117392,6 +117871,28 @@
       "special_hits": [],
       "title": "Commonwealth v. Anderson, C., Pet. - No. 301 MAL 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/302MAL2026 - 107051786386427592.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "jQ\ufffd(\ufffd.\ufffdE\ufffd\ufffdE\ufffd\ufffd\ufffd^N\ufffd\ufffd\u00006(\ufffd\u001b\ufffd\ufffd\u0015lg\ufffd\u000f\u000fev\u0004\ufffd\\J\ufffdY\u07d1^\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd*S9\ufffd\u07d4\u0006\ufffdw \ufffd$\ufffd\ufffd\ufffd\u0017\ufffd0\ufffdI\ufffd\ufffd_\ufffd8\ufffdn\ufffd\u051bL\ufffdQ > endobj 32 0 obj < > endobj 33 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 38 0 R/Group< >/Tabs/S/Parent 28 0 R>> endobj 34 0 obj < > endobj 35 0 obj < > endobj 36 0 obj < > endobj...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/302MAL2026 - 107051786386427592.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "In Re: Bush, G.; Petition of: Bush, M. - No. 302 MAL 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/3030DD3 - 106762929356221267.pdf": {
       "court": "Pennsylvania Supreme Court",
       "doc_types": [
@@ -117678,6 +118179,28 @@
       "special_hits": [],
       "title": "Haynes, E., Pet. v. Ton, B., et al. - No. 309 EAL 2025"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/309MAL2026 - 107051789386428005.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "4\u001b\ufffd\ufffd9w\ufffdvZ\u050a\u0015\ufffd\u0629\ufffd%\ufffd\u0688\ufffdJ{\u000e\ufffdg\ufffdc\ufffd[\ufffd\ufffd\ufffd\ufffd\ufffd\u0000\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd $ }\ufffdl\ufffd \ufffd\u0007\\\u0006\u0000a endstream endobj 39 0 obj < > endobj 43 0 obj < > endobj 44 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 51 0 R/Group< >/Tabs/S/Parent 39 0 R>> endobj 45 0 obj < > endobj 46 0 obj <...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/309MAL2026 - 107051789386428005.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Commonwealth v. Hanson, C., Pet. - No. 309 MAL 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/30EM2026 - 106817376362449147.pdf": {
       "court": "Pennsylvania Supreme Court",
       "doc_types": [
@@ -117831,6 +118354,28 @@
       "score": 70,
       "special_hits": [],
       "title": "In the Matter of: Marco Di Prato - No. 3100 DD3"
+    },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/310MAL2026 - 107051790386428005.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "4\u001b\ufffd\ufffd9w\ufffdvZ\u050a\u0015\ufffd\u0629\ufffd%\ufffd\u0688\ufffdJ{\u000e\ufffdg\ufffdc\ufffd[\ufffd\ufffd\ufffd\ufffd\ufffd\u0000\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd $ }\ufffdl\ufffd \ufffd\u0007\\\u0006\u0000a endstream endobj 39 0 obj < > endobj 43 0 obj < > endobj 44 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 51 0 R/Group< >/Tabs/S/Parent 39 0 R>> endobj 45 0 obj < > endobj 46 0 obj <...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/310MAL2026 - 107051790386428005.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Commonwealth v. Hanson, C., Pet. - No. 310 MAL 2026"
     },
     "https://www.pacourts.us/assets/opinions/Supreme/out/313EAL2025 - 106709118350190698.pdf": {
       "court": "Pennsylvania Supreme Court",
@@ -125104,6 +125649,28 @@
       "special_hits": [],
       "title": "Sollenberger, S. v. Funk, J., Pet. - No. 443 MAL 2024"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/443MAL2026 - 107051792386428428.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "\ufffd\ufffd\ufffd\ufffd;\ufffd\ufffd\u45629\u0013;\ufffd\ufffd$\ufffdS\u001bq_h\ufffdA\ufffdN\ufffdLu\ufffd\ufffd\ufffdw \ufffd7z\ufffdN\ufffd\ufffd\ufffdA\"\ufffd\u0017\ufffdV\ufffd0\ufffd\u0001\u0016\ufffd\u0000\ufffd endstream endobj 28 0 obj < > endobj 32 0 obj < > endobj 33 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 38 0 R/Group< >/Tabs/S/Parent 28 0 R>> endobj 34 0 obj < > endobj 35 0 obj < > endobj...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/443MAL2026 - 107051792386428428.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Wells Fargo Bank v. Hewitt, J., et al.; Pet. of: Hewitt, S. - No. 443 MAL 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/444EAL2025 - 106757514355559615.pdf": {
       "court": "Pennsylvania Supreme Court",
       "doc_types": [
@@ -125499,6 +126066,28 @@
       "score": 70,
       "special_hits": [],
       "title": "Commonwealth. v. Furniss, C., Pet - No. 451 MAL 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/451MAL2026 - 107051800386428856.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "\ufffd\u6c75\ufffd\ufffd\ufffdz\ufffd \ufffdN\ufffdZ\u0482\ufffd\ufffdk\u0012\u07e9M\ufffd/\ufffd\ufffd`\ufffdS\ufffd\ufffdj\u0015\ufffd_\ufffd\ufffd\u0001x\ufffd\ufffd\ud13c\ufffd\u001b\ufffd \ufffd\ufffdl\ufffd \ufffd\u001bO\ufffd\ufffd\ufffd endstream endobj 35 0 obj < > endobj 39 0 obj < > endobj 40 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 612 792]/Contents 46 0 R/Group< >/Tabs/S/Parent 35 0 R>> endobj 41 0 obj < > endobj 42 0 obj <...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/451MAL2026 - 107051800386428856.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "Freedom Mortgage Corp. v. Torres, H., Pet. - No. 451 MAL 2026"
     },
     "https://www.pacourts.us/assets/opinions/Supreme/out/452EAL2025 - 106757405355548143.pdf": {
       "court": "Pennsylvania Supreme Court",
@@ -147557,6 +148146,29 @@
       "special_hits": [],
       "title": "In Re: Modification of the Magisterial Districts within the 23rd (Berks) Judicial District - No. 565 Magisterial Rules Docket"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/Order Entered - 107052639386512589.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "doc_types": [
+        "Unknown"
+      ],
+      "excerpt": "^O\ufffd\ufffd\ufffdI\ufffd(V\ufffd|\ufffd\ufffd\ufffd\u0137j\u0013\ufffd \ufffd\ufffd\u001b\ufffd\ufffde\ufffd[\ufffdw\ufffdq\ufffd\u0007\ufffd\ufffd{;!\u007f\ufffd\u0006\ufffdJ?<\u001b\ufffd\ufffd\ufffd\u0006\ufffd\ufffd\ufffd\ufffd endstream endobj 34 0 obj < > endobj 38 0 obj < > endobj 39 0 obj < >/ExtGState< >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/MediaBox[0 0 614.03998 792]/Contents 45 0 R/Group< >/Tabs/S/Parent 34 0 R>> endobj 40 0 obj < > endobj 41 0 obj < > endobj...",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "flags": [
+        "PLACE"
+      ],
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/Order Entered - 107052639386512589.pdf",
+      "pdf_link": null,
+      "place_hits": [
+        "Media",
+        "Chester"
+      ],
+      "processed_utc": "2026-12-30T22:38:10+00:00",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "reversal_hits": [],
+      "score": 70,
+      "special_hits": [],
+      "title": "In Re: Modification of the Magisterial Districts within the 15th (Chester) Judicial District of the Commonwealth of Pennsylvania - No. 566 Magisterial Rules Docket"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/Order Entered - 2020106829433363723027.pdf": {
       "court": "Pennsylvania Supreme Court",
       "doc_types": [
@@ -158646,6 +159258,27 @@
       "published_utc": "2026-12-29T05:00:00+00:00",
       "title": "Judgment Lists"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/123026 E.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/123026 E.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Judgment Lists"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/123026 M.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/123026 M.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Judgment Lists"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/123026 W.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/123026 W.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Judgment Lists"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/2201EDA2025jo - 106712735350608739.pdf": {
       "court": "Superior Court",
       "first_seen_utc": "2026-03-13T20:29:02+00:00",
@@ -160479,6 +161112,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A09014-26m - 106804435360938911.pdf",
       "published_utc": "2026-06-02T04:00:00+00:00",
       "title": "Jung, M. v. Jung, Y.\nNo. 680 WDA 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A09015-26m - 107052165386469528.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A09015-26m - 107052165386469528.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "In Re: Miller Trust Agreement, Appeal of: Miller, W.\nNo. 979 WDA 2025"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A09016-26m - 106900338371353828.pdf": {
       "court": "Superior Court",
@@ -164183,6 +164823,13 @@
       "published_utc": "2026-04-10T04:00:00+00:00",
       "title": "Com. v. Patz, K.\nNo. 1570 WDA 2024"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A23037-26m - 107052040386459211.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A23037-26m - 107052040386459211.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Farmer, L. v. Lanier, C.\nNo. 211 EDA 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A23038-26m - 107023806383921274.pdf": {
       "court": "Superior Court",
       "first_seen_utc": "2026-12-07T23:30:19+00:00",
@@ -164322,6 +164969,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A24039-26m - 107030971384618535.pdf",
       "published_utc": "2026-12-11T05:00:00+00:00",
       "title": "In the Int. of: L.N., a Minor\nNo. 659 MDA 2026"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A24040-26m - 107052089386462100.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A24040-26m - 107052089386462100.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "In Re: Mental Health Commitments Appeal of: S.R.L.\nNo. 57 MDA 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A24042-25jo - 107023729383908789.pdf": {
       "court": "Superior Court",
@@ -164784,6 +165438,20 @@
       "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A27022-25o - 106719068351287749.pdf",
       "published_utc": "2026-03-19T04:00:00+00:00",
       "title": "Griffin, T. v. The Bryn Mawr Hospital\nNo. 3361 EDA 2024"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A27022-26m - 107051905386446104.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A27022-26m - 107051905386446104.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Pancella, E. v. 2509 South Fourth Operating\nNo. 558 EDA 2026"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-A27023-26m - 107051972386451040.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-A27023-26m - 107051972386451040.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "In the Int. of: A.S., Appeal of: T.W.\nNo. 1818 EDA 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-A27026-26jo - 107027715384290229.pdf": {
       "court": "Superior Court",
@@ -171442,6 +172110,13 @@
       "published_utc": "2026-08-19T04:00:00+00:00",
       "title": "Com. v. Siple, G.\nNo. 2497 EDA 2025"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S20002-26m - 107052105386463612.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S20002-26m - 107052105386463612.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Com. v. Harris J.\nNo. 1067 EDA 2024"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S20003-26m - 106967561378366994.pdf": {
       "court": "Superior Court",
       "first_seen_utc": "2026-10-20T18:15:00+00:00",
@@ -171469,6 +172144,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S20007-26m - 106994462380917452.pdf",
       "published_utc": "2026-11-10T05:00:00+00:00",
       "title": "Com. v. Mays, W.\nNo. 1102 EDA 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S20008-26m - 107052136386466392.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S20008-26m - 107052136386466392.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Com. v. Geary, A.\nNo. 1416 EDA 2025"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S20009-26m - 106985752380058102.pdf": {
       "court": "Superior Court",
@@ -173451,6 +174133,13 @@
       "published_utc": "2026-11-10T05:00:00+00:00",
       "title": "Com. v. George, J., II\nNo. 1796 MDA 2025"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S26021-26m - 107052081386460767.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S26021-26m - 107052081386460767.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Com. v. Brown, R., Jr.\nNo. 1687 MDA 2025"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S26022-26m - 107005359381987461.pdf": {
       "court": "Superior Court",
       "first_seen_utc": "2026-11-20T00:11:04+00:00",
@@ -174087,6 +174776,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S28024-26jo - 106913285372731553.pdf",
       "published_utc": "2026-09-04T04:00:00+00:00",
       "title": "Com. v. Nalbandian, G.\nNo. 1347 MDA 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S28025-26o - 107052071386459763.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S28025-26o - 107052071386459763.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Com. v. Rosa-Escalera, A.\nNo. 1509 MDA 2025"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S28026-26m - 106895778370877548.pdf": {
       "court": "Superior Court",
@@ -175537,6 +176233,13 @@
       "published_utc": "2026-09-17T04:00:00+00:00",
       "title": "Com. v. Chester, A.\nNo. 329 EDA 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S33021-26m - 107052078386460363.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S33021-26m - 107052078386460363.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Com. v. Washington, N.\nNo. 2406 EDA 2025"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S33022-26m - 106939389375552127.pdf": {
       "court": "Superior Court",
       "first_seen_utc": "2026-09-28T18:20:55+00:00",
@@ -176243,6 +176946,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S35037-26m - 107037194385179561.pdf",
       "published_utc": "2026-12-16T05:00:00+00:00",
       "title": "Com. v. Fountain, D.\nNo. 2517 EDA 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S35038-26m - 107052294386486103.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S35038-26m - 107052294386486103.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Com. v. Fountain, D.\nNo. 2519 EDA 2025"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S35039-26m - 107037227385183232.pdf": {
       "court": "Superior Court",
@@ -177000,6 +177710,13 @@
       "published_utc": "2026-12-22T05:00:00+00:00",
       "title": "Com. v. Randolph, T.\nNo. 429 MDA 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S38031-26m - 107052092386462818.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S38031-26m - 107052092386462818.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Stewart, G. v. Rogers, J.\nNo. 385 MDA 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S38032-26m - 107014532382940402.pdf": {
       "court": "Superior Court",
       "first_seen_utc": "2026-12-01T05:23:28+00:00",
@@ -177511,6 +178228,13 @@
       "published_utc": "2026-11-19T05:00:00+00:00",
       "title": "Com. v. Strait, O.\nNo. 535 WDA 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S40029-26m - 107052112386464370.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S40029-26m - 107052112386464370.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Com. v. Miller, D.\nNo. 613 WDA 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S40032-26m - 106997834381257550.pdf": {
       "court": "Superior Court",
       "first_seen_utc": "2026-11-13T20:14:56+00:00",
@@ -177539,6 +178263,13 @@
       "published_utc": "2026-11-06T05:00:00+00:00",
       "title": "Com. v. Robertson, T.\nNo. 343 WDA 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S40042-26m - 107051886386444040.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S40042-26m - 107051886386444040.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Com. v. Beck, D.\nNo. 536 WDA 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S40044-26o - 106989141380412018.pdf": {
       "court": "Superior Court",
       "first_seen_utc": "2026-11-05T19:22:29+00:00",
@@ -177559,6 +178290,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S40045-25m - 106887463370019726.pdf",
       "published_utc": "2026-08-13T04:00:00+00:00",
       "title": "Com. v. Martin, K.\nNo. 1135 MDA 2024"
+    },
+    "https://www.pacourts.us/assets/opinions/Superior/out/J-S41003-26o - 107052121386464677.pdf": {
+      "court": "Superior Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Superior/out/J-S41003-26o - 107052121386464677.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Snyder, T. v. Kramer, D.\nNo. 1092 MDA 2026"
     },
     "https://www.pacourts.us/assets/opinions/Superior/out/J-S41004-26m - 107040267385492371.pdf": {
       "court": "Superior Court",
@@ -180773,6 +181511,13 @@
       "published_utc": "2026-08-24T04:00:00+00:00",
       "title": "Lapp, E., Pet. v. Franklin, J., et al. - No. 131 MM 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/131WAL2026 - 107051802386429392.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/131WAL2026 - 107051802386429392.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Commonwealth v. Phillips, E., Pet. - No. 131 WAL 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/131WM2026 - 106980538379614208.pdf": {
       "court": "Pennsylvania Supreme Court",
       "first_seen_utc": "2026-10-29T22:20:09+00:00",
@@ -181970,6 +182715,13 @@
       "published_utc": "2026-04-15T04:00:00+00:00",
       "title": "In Re: Nom. Pet. of Griffith; Apl. of: Peake - No. 17 EAP 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/170EAL2026 - 107051772386426940.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/170EAL2026 - 107051772386426940.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Commonwealth v. Hutchinson, D., Pet. - No. 170 EAL 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/170MAL2026 - 106932767374845035.pdf": {
       "court": "Pennsylvania Supreme Court",
       "first_seen_utc": "2026-09-22T19:29:39+00:00",
@@ -181983,6 +182735,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Supreme/out/170MM2026 - 106961564377762882.pdf",
       "published_utc": "2026-10-15T04:00:00+00:00",
       "title": "US Bank Trust Natl. Assoc. v. Schaeffer, K., Pet. - No. 170 MM 2026"
+    },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/171EAL2026 - 107051773386426940.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/171EAL2026 - 107051773386426940.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Commonwealth v. Hutchinson, D., Pet. - No. 171 EAL 2026"
     },
     "https://www.pacourts.us/assets/opinions/Supreme/out/171MAL2026 - 106932768374845035.pdf": {
       "court": "Pennsylvania Supreme Court",
@@ -185330,6 +186089,13 @@
       "published_utc": "2026-03-09T04:00:00+00:00",
       "title": "Commonwealth. v. Bebo, T., Pet. - No. 296 MAL 2025"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/296MAL2026 - 107051783386427241.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/296MAL2026 - 107051783386427241.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Commonwealth v. Almodovar, E., Pet. - No. 296 MAL 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/296WAL2025 - 106763397356272097.pdf": {
       "court": "Pennsylvania Supreme Court",
       "first_seen_utc": "2026-04-27T19:11:17+00:00",
@@ -185498,6 +186264,13 @@
       "published_utc": "2026-09-16T04:00:00+00:00",
       "title": "Commonwealth v. Anderson, C., Pet. - No. 301 MAL 2026"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/302MAL2026 - 107051786386427592.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/302MAL2026 - 107051786386427592.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "In Re: Bush, G.; Petition of: Bush, M. - No. 302 MAL 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/3030DD3 - 106762929356221267.pdf": {
       "court": "Pennsylvania Supreme Court",
       "first_seen_utc": "2026-04-28T19:26:31+00:00",
@@ -185589,6 +186362,13 @@
       "published_utc": "2026-03-11T04:00:00+00:00",
       "title": "Haynes, E., Pet. v. Ton, B., et al. - No. 309 EAL 2025"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/309MAL2026 - 107051789386428005.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/309MAL2026 - 107051789386428005.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Commonwealth v. Hanson, C., Pet. - No. 309 MAL 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/30EM2026 - 106817376362449147.pdf": {
       "court": "Pennsylvania Supreme Court",
       "first_seen_utc": "2026-06-12T19:00:23+00:00",
@@ -185637,6 +186417,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Supreme/out/3100DD3 - 106922584373728239.pdf",
       "published_utc": "2026-09-14T04:00:00+00:00",
       "title": "In the Matter of: Marco Di Prato - No. 3100 DD3"
+    },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/310MAL2026 - 107051790386428005.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/310MAL2026 - 107051790386428005.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Commonwealth v. Hanson, C., Pet. - No. 310 MAL 2026"
     },
     "https://www.pacourts.us/assets/opinions/Supreme/out/313EAL2025 - 106709118350190698.pdf": {
       "court": "Pennsylvania Supreme Court",
@@ -187955,6 +188742,13 @@
       "published_utc": "2026-06-24T04:00:00+00:00",
       "title": "Sollenberger, S. v. Funk, J., Pet. - No. 443 MAL 2024"
     },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/443MAL2026 - 107051792386428428.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/443MAL2026 - 107051792386428428.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Wells Fargo Bank v. Hewitt, J., et al.; Pet. of: Hewitt, S. - No. 443 MAL 2026"
+    },
     "https://www.pacourts.us/assets/opinions/Supreme/out/444EAL2025 - 106757514355559615.pdf": {
       "court": "Pennsylvania Supreme Court",
       "first_seen_utc": "2026-04-21T19:10:54+00:00",
@@ -188080,6 +188874,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Supreme/out/451MAL2025 - 106731734352693587.pdf",
       "published_utc": "2026-03-31T04:00:00+00:00",
       "title": "Commonwealth. v. Furniss, C., Pet - No. 451 MAL 2025"
+    },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/451MAL2026 - 107051800386428856.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/451MAL2026 - 107051800386428856.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "Freedom Mortgage Corp. v. Torres, H., Pet. - No. 451 MAL 2026"
     },
     "https://www.pacourts.us/assets/opinions/Supreme/out/452EAL2025 - 106757405355548143.pdf": {
       "court": "Pennsylvania Supreme Court",
@@ -195269,6 +196070,13 @@
       "link": "https://www.pacourts.us/assets/opinions/Supreme/out/Order Entered - 107050209386327725.pdf",
       "published_utc": "2026-12-29T05:00:00+00:00",
       "title": "In Re: Modification of the Magisterial Districts within the 23rd (Berks) Judicial District - No. 565 Magisterial Rules Docket"
+    },
+    "https://www.pacourts.us/assets/opinions/Supreme/out/Order Entered - 107052639386512589.pdf": {
+      "court": "Pennsylvania Supreme Court",
+      "first_seen_utc": "2026-12-30T22:38:10+00:00",
+      "link": "https://www.pacourts.us/assets/opinions/Supreme/out/Order Entered - 107052639386512589.pdf",
+      "published_utc": "2026-12-30T05:00:00+00:00",
+      "title": "In Re: Modification of the Magisterial Districts within the 15th (Chester) Judicial District of the Commonwealth of Pennsylvania - No. 566 Magisterial Rules Docket"
     },
     "https://www.pacourts.us/assets/opinions/Supreme/out/Order Entered - 2020106829433363723027.pdf": {
       "court": "Pennsylvania Supreme Court",
